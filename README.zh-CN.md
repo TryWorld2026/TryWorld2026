@@ -60,6 +60,12 @@ C# / .NET 10 / WPF · Electron · React · TypeScript · GPL-3.0
 <sub>每天自动同步新合并的公开 PR。</sub>
 <!-- CONTRIBUTIONS:END -->
 
+## magpie 贡献者卡片
+
+<a href="https://usemagpie.ai/c/tryworld2026">
+  <img src="https://usemagpie.ai/c/tryworld2026/og.jpg?lang=zh" alt="magpie 贡献者 No. 0179 —— 传奇全栈喜鹊" width="100%">
+</a>
+
 ## 技术方向
 
 | 正在做的事 | 项目中使用的技术 |
