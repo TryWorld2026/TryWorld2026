@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="1000" src="https://raw.githubusercontent.com/TryWorld2026/TryWorld2026/main/assets/hero-crt.jpg" alt="TryWorld2026 — green CRT terminal card">
+  <img width="1000" src="https://raw.githubusercontent.com/TryWorld2026/TryWorld2026/main/assets/hero-crt.gif" alt="TryWorld2026 — green CRT terminal card">
 </p>
 
 # TryWorld

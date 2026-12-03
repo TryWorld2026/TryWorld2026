@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="1000" src="https://raw.githubusercontent.com/TryWorld2026/TryWorld2026/main/assets/hero-crt.jpg" alt="TryWorld2026 —— 绿色 CRT 终端卡片">
+  <img width="1000" src="https://raw.githubusercontent.com/TryWorld2026/TryWorld2026/main/assets/hero-crt.gif" alt="TryWorld2026 —— 绿色 CRT 终端卡片">
 </p>
 
 # 试界 TryWorld
