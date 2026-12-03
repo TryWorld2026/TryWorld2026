@@ -1,6 +1,5 @@
-<p>
-  <img src="https://raw.githubusercontent.com/TryWorld2026/TryWorld2026/main/assets/hero-light.svg#gh-light-mode-only" alt="试界 TryWorld — 尝试，即世界。Explore by Trying." width="100%">
-  <img src="https://raw.githubusercontent.com/TryWorld2026/TryWorld2026/main/assets/hero-dark.svg#gh-dark-mode-only" alt="试界 TryWorld — 尝试，即世界。Explore by Trying." width="100%">
+<p align="center">
+  <img width="1000" src="https://raw.githubusercontent.com/TryWorld2026/TryWorld2026/main/assets/hero-crt.jpg" alt="TryWorld2026 —— 绿色 CRT 终端卡片">
 </p>
 
 # 试界 TryWorld

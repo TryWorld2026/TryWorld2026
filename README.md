@@ -1,6 +1,5 @@
-<p>
-  <img src="https://raw.githubusercontent.com/TryWorld2026/TryWorld2026/main/assets/hero-light.svg#gh-light-mode-only" alt="TryWorld — Explore by Trying." width="100%">
-  <img src="https://raw.githubusercontent.com/TryWorld2026/TryWorld2026/main/assets/hero-dark.svg#gh-dark-mode-only" alt="TryWorld — Explore by Trying." width="100%">
+<p align="center">
+  <img width="1000" src="https://raw.githubusercontent.com/TryWorld2026/TryWorld2026/main/assets/hero-crt.jpg" alt="TryWorld2026 — green CRT terminal card">
 </p>
 
 # TryWorld
