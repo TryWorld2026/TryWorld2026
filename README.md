@@ -61,6 +61,12 @@ My contributions accepted and merged into external open-source projects.
 <sub>Synced daily as public PRs are merged.</sub>
 <!-- CONTRIBUTIONS:END -->
 
+## magpie contributor card
+
+<a href="https://usemagpie.ai/c/tryworld2026">
+  <img src="https://usemagpie.ai/c/tryworld2026/og.jpg?lang=en" alt="magpie contributor No. 0179 — Legendary Full-Stack Magpie" width="100%">
+</a>
+
 ## What I work with
 
 | Work | Technologies used in my projects |
