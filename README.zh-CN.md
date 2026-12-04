@@ -10,25 +10,18 @@
 
 ## 精选项目
 
-一个我在持续做的项目，和一个已经做完并归档的项目。其余仓库是我为了学习而做的东西，不列在这里。
+一个在持续做的项目。其余不列在这里。
 
 ### 纸上算法 Paper Algorithm
 
 **把一句话变成成片的口播视频的 AI 技能集** —— [仓库](https://github.com/TryWorld2026/paper-algorithm)
 
-三个 Agent Skills 把选题、写稿、打磨、出片、封面、标题和四平台发布计划串成一条流水线。两道硬闸门要求显式确认后才能渲染，另有一道机器检查在脚本展示之前就拦掉套话。33 star、5 fork——这里唯一被其他人真正用起来的项目。
+三个 Agent Skills 把选题、写稿、打磨、出片、封面、标题和四平台发布串成一条流水线。两道硬闸门没确认不渲染，机器检查在展示前拦掉套话。35 star、5 fork——这里唯一被别人用起来的项目。
 
 Python · Agent Skills · HyperFrames · CC BY-SA 4.0
 
-### 灵屿 Lingyu —— 已归档
+其余是学习项目：一个 B 站人格鉴定生成器、一个中式恐怖文字冒险、两个体育计分板、一份国产 AI 零基础教程。都是真的、都过了测试，但那是练习，不是作品集。
 
-**免费开源的 Windows 桌面灵动岛与工作台** —— [官网](https://lingyu.tryworld.com.cn/) · [仓库](https://github.com/TryWorld2026/Lingyu)
-
-音乐、真实天气、专注计时与 AI，装在一个桌面胶囊和一个可调整大小的工作台里。无广告、无会员、无付费墙；AI 可连接本地模型或你自己的 API Key。16 个 release，其中包含把整个客户端用 C# / .NET 10 / WPF 重写的原生版，旧客户端保留 Electron 实现。2026 年 10 月停止开发：仓库已归档为只读，发行包保留供参考。与其半吊子维护，不如把它如实收尾。
-
-C# / .NET 10 / WPF · Electron · React · TypeScript · GPL-3.0
-
-其余仓库是我为了学习而做的东西：一个 B 站人格鉴定生成器、一个中式恐怖文字冒险、两个体育计分板、一份国产 AI 零基础教程。它们都是真的、都过了测试，但那是练习，不是作品集。去[仓库列表](https://github.com/TryWorld2026?tab=repositories)看。
 ## 开源贡献
 
 <!-- CONTRIBUTIONS:START -->
@@ -73,7 +66,7 @@ C# / .NET 10 / WPF · Electron · React · TypeScript · GPL-3.0
 | 桌面工具与交互 | TypeScript、React、Electron、C# / WPF |
 | 实用 Web 产品与内容工作流 | JavaScript、Cloudflare Workers / D1、Python、Agent Skills |
 
-项目问题、使用反馈和改进想法，欢迎在对应仓库提 Issue。想看每个项目的进展，[订阅 Releases](https://github.com/TryWorld2026?tab=repositories) 或直接到对应仓库提 Issue。
+有问题、反馈或改进想法，欢迎在对应仓库提 Issue。
 
 ## 许可
 
