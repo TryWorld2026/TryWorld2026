@@ -54,9 +54,11 @@ Python · Agent Skills · HyperFrames · CC BY-SA 4.0
 
 ## magpie 贡献者卡片
 
-<a href="https://usemagpie.ai/c/tryworld2026">
-  <img src="https://usemagpie.ai/c/tryworld2026/og.jpg?lang=zh" alt="magpie 贡献者 No. 0179 —— 传奇全栈喜鹊" width="100%">
-</a>
+<p align="center">
+  <a href="https://usemagpie.ai/c/tryworld2026">
+    <img width="650" src="https://usemagpie.ai/c/tryworld2026/og.jpg?lang=zh" alt="magpie 贡献者 No. 0179 —— 传奇全栈喜鹊">
+  </a>
+</p>
 
 ## 技术方向
 

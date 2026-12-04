@@ -54,9 +54,11 @@ My contributions accepted and merged into external open-source projects.
 
 ## magpie contributor card
 
-<a href="https://usemagpie.ai/c/tryworld2026">
-  <img src="https://usemagpie.ai/c/tryworld2026/og.jpg?lang=en" alt="magpie contributor No. 0179 — Legendary Full-Stack Magpie" width="100%">
-</a>
+<p align="center">
+  <a href="https://usemagpie.ai/c/tryworld2026">
+    <img width="650" src="https://usemagpie.ai/c/tryworld2026/og.jpg?lang=en" alt="magpie contributor No. 0179 — Legendary Full-Stack Magpie">
+  </a>
+</p>
 
 ## What I work with
 
