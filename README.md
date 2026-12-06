@@ -20,7 +20,7 @@ Three Agent Skills chain topic, script, polish, rendering, covers, titles and a 
 
 Python · Agent Skills · HyperFrames · CC BY-SA 4.0
 
-The rest are learning projects — a B站 personality-certificate generator, a Chinese-horror text adventure, two sports scoreboards, a beginner's guide to Chinese AI tools. Real and tested, but practice, not portfolio.
+The rest are learning projects — a B站 personality-certificate generator, a Chinese-horror text adventure, a badminton scoreboard. Real and tested, but practice, not portfolio.
 
 ## Open source
 
