@@ -1,6 +1,6 @@
 # 已合并 PR 贡献记录 · Merged pull requests
 
-作者：[TryWorld2026](https://github.com/TryWorld2026) · 56 个已合并 PR · 51 个外部项目 PR · 5 个自身项目 PR
+作者：[TryWorld2026](https://github.com/TryWorld2026) · 57 个已合并 PR · 52 个外部项目 PR · 5 个自身项目 PR
 
 自动核对月份：**2026-12**（北京时间）。有变动时更新记录，至少每月刷新一次核对月份。
 
@@ -14,6 +14,7 @@
 
 | 合并日期（北京时间） | 项目 / PR | 标题 / Title |
 | --- | --- | --- |
+| 2026-12-07 | [wrong-nebula/forma #261](https://github.com/wrong-nebula/forma/pull/261) | fix\(mcp\): advertise the \`normals\` inspect topic |
 | 2026-10-13 | [yetone/magpie #1079](https://github.com/yetone/magpie/pull/1079) | fix\(autostart\): a launch agent left half-written reads as Open at log… |
 | 2026-10-13 | [yetone/magpie #1081](https://github.com/yetone/magpie/pull/1081) | fix\(autostart\): turning Open at login off says so when the Run key refuses it |
 | 2026-10-13 | [yetone/magpie #1076](https://github.com/yetone/magpie/pull/1076) | plugin: a plugin pinned to a version, or turned off, keeps both throu… |
