@@ -25,13 +25,13 @@ The rest are learning projects — a B站 personality-certificate generator, a C
 ## Open source
 
 <!-- CONTRIBUTIONS:START -->
-**52 merged PRs · 5 external projects**
+**57 merged PRs · 5 external projects**
 
 My contributions accepted and merged into external open-source projects.
 
 | Project | Merged PRs |
 | --- | --- |
-| [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 1 |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 6 |
 | [yetone/magpie](https://github.com/yetone/magpie) | 39 |
 | [magpie-community/plugins](https://github.com/magpie-community/plugins) | 2 |
 | [ShDH-CMYK/heikesong-zuopin](https://github.com/ShDH-CMYK/heikesong-zuopin) | 1 |
@@ -39,14 +39,14 @@ My contributions accepted and merged into external open-source projects.
 
 **Recently merged**
 
-- [wrong-nebula/forma #261](https://github.com/wrong-nebula/forma/pull/261) — fix\(mcp\): advertise the \`normals\` inspect topic
+- [wrong-nebula/sculta #72](https://github.com/wrong-nebula/sculta/pull/72) — fix\(lang\): reject duplicate keyword arguments
+- [wrong-nebula/sculta #74](https://github.com/wrong-nebula/sculta/pull/74) — fix\(primitives\): reject duplicate loft elevations
+- [wrong-nebula/sculta #77](https://github.com/wrong-nebula/sculta/pull/77) — fix: scale-invariant clearance contact detection
+- [wrong-nebula/sculta #86](https://github.com/wrong-nebula/sculta/pull/86) — fix\(mcp\): bound stdio frame size in the native server
+- [wrong-nebula/sculta #305](https://github.com/wrong-nebula/sculta/pull/305) — docs: describe on\(\) placement semantics
+- [wrong-nebula/sculta #261](https://github.com/wrong-nebula/sculta/pull/261) — fix\(mcp\): advertise the \`normals\` inspect topic
 - [yetone/magpie #1079](https://github.com/yetone/magpie/pull/1079) — fix\(autostart\): a launch agent left half-written reads as Open at log…
 - [yetone/magpie #1081](https://github.com/yetone/magpie/pull/1081) — fix\(autostart\): turning Open at login off says so when the Run key refuses it
-- [yetone/magpie #1076](https://github.com/yetone/magpie/pull/1076) — plugin: a plugin pinned to a version, or turned off, keeps both throu…
-- [yetone/magpie #1075](https://github.com/yetone/magpie/pull/1075) — gateway: a Chat turn&#x27;s thinking is read in every spelling the client …
-- [yetone/magpie #1180](https://github.com/yetone/magpie/pull/1180) — agent tests: a fake omp a Windows PATH lookup answers to, and the distro probe is skipped where a Windows shell calls the temp folder a drive
-- [yetone/magpie #1015](https://github.com/yetone/magpie/pull/1015) — fix\(gateway\): a refusal that arrives once the reply began rests nobody
-- [yetone/magpie #427](https://github.com/yetone/magpie/pull/427) — agent: add Reasonix Studio with separate Executor and Plan models
 
 [Complete merged PR archive](https://github.com/TryWorld2026/TryWorld2026/blob/main/CONTRIBUTIONS.md) · [Merged PRs on GitHub](https://github.com/search?q=author%3ATryWorld2026+is%3Apr+is%3Apublic+is%3Amerged&type=pullrequests)
 
