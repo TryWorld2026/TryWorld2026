@@ -25,13 +25,13 @@ The rest are learning projects — a B站 personality-certificate generator, a C
 ## Open source
 
 <!-- CONTRIBUTIONS:START -->
-**57 merged PRs · 5 external projects**
+**58 merged PRs · 5 external projects**
 
 My contributions accepted and merged into external open-source projects.
 
 | Project | Merged PRs |
 | --- | --- |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 6 |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 7 |
 | [yetone/magpie](https://github.com/yetone/magpie) | 39 |
 | [magpie-community/plugins](https://github.com/magpie-community/plugins) | 2 |
 | [ShDH-CMYK/heikesong-zuopin](https://github.com/ShDH-CMYK/heikesong-zuopin) | 1 |
@@ -39,6 +39,7 @@ My contributions accepted and merged into external open-source projects.
 
 **Recently merged**
 
+- [wrong-nebula/sculta #345](https://github.com/wrong-nebula/sculta/pull/345) — perf\(core\): index dense vertex welds without changing representatives
 - [wrong-nebula/sculta #72](https://github.com/wrong-nebula/sculta/pull/72) — fix\(lang\): reject duplicate keyword arguments
 - [wrong-nebula/sculta #74](https://github.com/wrong-nebula/sculta/pull/74) — fix\(primitives\): reject duplicate loft elevations
 - [wrong-nebula/sculta #77](https://github.com/wrong-nebula/sculta/pull/77) — fix: scale-invariant clearance contact detection
@@ -46,7 +47,6 @@ My contributions accepted and merged into external open-source projects.
 - [wrong-nebula/sculta #305](https://github.com/wrong-nebula/sculta/pull/305) — docs: describe on\(\) placement semantics
 - [wrong-nebula/sculta #261](https://github.com/wrong-nebula/sculta/pull/261) — fix\(mcp\): advertise the \`normals\` inspect topic
 - [yetone/magpie #1079](https://github.com/yetone/magpie/pull/1079) — fix\(autostart\): a launch agent left half-written reads as Open at log…
-- [yetone/magpie #1081](https://github.com/yetone/magpie/pull/1081) — fix\(autostart\): turning Open at login off says so when the Run key refuses it
 
 [Complete merged PR archive](https://github.com/TryWorld2026/TryWorld2026/blob/main/CONTRIBUTIONS.md) · [Merged PRs on GitHub](https://github.com/search?q=author%3ATryWorld2026+is%3Apr+is%3Apublic+is%3Amerged&type=pullrequests)
 

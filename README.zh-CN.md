@@ -25,13 +25,13 @@ Python · Agent Skills · HyperFrames · CC BY-SA 4.0
 ## 开源贡献
 
 <!-- CONTRIBUTIONS:START -->
-**57 个已合并 PR · 5 个外部项目**
+**58 个已合并 PR · 5 个外部项目**
 
 我向外部开源项目贡献的成果，已被上游合并。
 
 | 项目 | 已合并 PR |
 | --- | --- |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 6 |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 7 |
 | [yetone/magpie](https://github.com/yetone/magpie) | 39 |
 | [magpie-community/plugins](https://github.com/magpie-community/plugins) | 2 |
 | [ShDH-CMYK/heikesong-zuopin](https://github.com/ShDH-CMYK/heikesong-zuopin) | 1 |
@@ -39,6 +39,7 @@ Python · Agent Skills · HyperFrames · CC BY-SA 4.0
 
 **最近合并**
 
+- [wrong-nebula/sculta #345](https://github.com/wrong-nebula/sculta/pull/345) — perf\(core\): index dense vertex welds without changing representatives
 - [wrong-nebula/sculta #72](https://github.com/wrong-nebula/sculta/pull/72) — fix\(lang\): reject duplicate keyword arguments
 - [wrong-nebula/sculta #74](https://github.com/wrong-nebula/sculta/pull/74) — fix\(primitives\): reject duplicate loft elevations
 - [wrong-nebula/sculta #77](https://github.com/wrong-nebula/sculta/pull/77) — fix: scale-invariant clearance contact detection
@@ -46,7 +47,6 @@ Python · Agent Skills · HyperFrames · CC BY-SA 4.0
 - [wrong-nebula/sculta #305](https://github.com/wrong-nebula/sculta/pull/305) — docs: describe on\(\) placement semantics
 - [wrong-nebula/sculta #261](https://github.com/wrong-nebula/sculta/pull/261) — fix\(mcp\): advertise the \`normals\` inspect topic
 - [yetone/magpie #1079](https://github.com/yetone/magpie/pull/1079) — fix\(autostart\): a launch agent left half-written reads as Open at log…
-- [yetone/magpie #1081](https://github.com/yetone/magpie/pull/1081) — fix\(autostart\): turning Open at login off says so when the Run key refuses it
 
 [完整合并记录](https://github.com/TryWorld2026/TryWorld2026/blob/main/CONTRIBUTIONS.md) · [GitHub 已合并 PR](https://github.com/search?q=author%3ATryWorld2026+is%3Apr+is%3Apublic+is%3Amerged&type=pullrequests)
 

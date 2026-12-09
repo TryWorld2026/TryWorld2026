@@ -1,6 +1,6 @@
 # 已合并 PR 贡献记录 · Merged pull requests
 
-作者：[TryWorld2026](https://github.com/TryWorld2026) · 62 个已合并 PR · 57 个外部项目 PR · 5 个自身项目 PR
+作者：[TryWorld2026](https://github.com/TryWorld2026) · 63 个已合并 PR · 58 个外部项目 PR · 5 个自身项目 PR
 
 自动核对月份：**2026-12**（北京时间）。有变动时更新记录，至少每月刷新一次核对月份。
 
@@ -14,6 +14,7 @@
 
 | 合并日期（北京时间） | 项目 / PR | 标题 / Title |
 | --- | --- | --- |
+| 2026-12-08 | [wrong-nebula/sculta #345](https://github.com/wrong-nebula/sculta/pull/345) | perf\(core\): index dense vertex welds without changing representatives |
 | 2026-12-08 | [wrong-nebula/sculta #72](https://github.com/wrong-nebula/sculta/pull/72) | fix\(lang\): reject duplicate keyword arguments |
 | 2026-12-08 | [wrong-nebula/sculta #74](https://github.com/wrong-nebula/sculta/pull/74) | fix\(primitives\): reject duplicate loft elevations |
 | 2026-12-08 | [wrong-nebula/sculta #77](https://github.com/wrong-nebula/sculta/pull/77) | fix: scale-invariant clearance contact detection |
