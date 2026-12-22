@@ -1,6 +1,6 @@
 # 已合并 PR 贡献记录 · Merged pull requests
 
-作者：[TryWorld2026](https://github.com/TryWorld2026) · 65 个已合并 PR · 58 个外部项目 PR · 7 个自身项目 PR
+作者：[TryWorld2026](https://github.com/TryWorld2026) · 66 个已合并 PR · 58 个外部项目 PR · 8 个自身项目 PR
 
 自动核对月份：**2026-12**（北京时间）。有变动时更新记录，至少每月刷新一次核对月份。
 
@@ -77,6 +77,7 @@
 
 | 合并日期（北京时间） | 项目 / PR | 标题 / Title |
 | --- | --- | --- |
+| 2026-12-22 | [TryWorld2026/dsh-astra-mode #1](https://github.com/TryWorld2026/dsh-astra-mode/pull/1) | 0.4.0 candidate: fail-closed records, real Host E2E, external benchmark gate |
 | 2026-12-18 | [TryWorld2026/xiyu #2](https://github.com/TryWorld2026/xiyu/pull/2) | feat: 汐屿签名自动更新与官网动态同步 |
 | 2026-12-18 | [TryWorld2026/xiyu #1](https://github.com/TryWorld2026/xiyu/pull/1) | release: 官网、动效与新安装器源码收口 |
 | 2026-11-04 | [TryWorld2026/setpiece #4](https://github.com/TryWorld2026/setpiece/pull/4) | fix: skip update feed for CLI-only releases |
