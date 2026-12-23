@@ -1,6 +1,6 @@
 # 已合并 PR 贡献记录 · Merged pull requests
 
-作者：[TryWorld2026](https://github.com/TryWorld2026) · 66 个已合并 PR · 58 个外部项目 PR · 8 个自身项目 PR
+作者：[TryWorld2026](https://github.com/TryWorld2026) · 76 个已合并 PR · 68 个外部项目 PR · 8 个自身项目 PR
 
 自动核对月份：**2026-12**（北京时间）。有变动时更新记录，至少每月刷新一次核对月份。
 
@@ -14,6 +14,16 @@
 
 | 合并日期（北京时间） | 项目 / PR | 标题 / Title |
 | --- | --- | --- |
+| 2026-12-23 | [stencil-hq/tern #467](https://github.com/stencil-hq/tern/pull/467) | fix\(sdk\): dropped malformed UTF-8 bytes in TypeScript key decoding |
+| 2026-12-23 | [stencil-hq/tern #465](https://github.com/stencil-hq/tern/pull/465) | fix\(sdk\): decoded modifyOtherKeys, Alt+Escape and cursor reports in Rust keys |
+| 2026-12-23 | [stencil-hq/tern #464](https://github.com/stencil-hq/tern/pull/464) | fix\(sdk\): decoded modifyOtherKeys, Alt+Escape and cursor reports in Python keys |
+| 2026-12-23 | [stencil-hq/tern #457](https://github.com/stencil-hq/tern/pull/457) | fix\(sdk\): kept an Escape before an OSC 5522 packet from merging into the next key |
+| 2026-12-23 | [stencil-hq/tern #447](https://github.com/stencil-hq/tern/pull/447) | fix\(ui\): ran new\_tab overrides from session tab controls |
+| 2026-12-23 | [stencil-hq/tern #434](https://github.com/stencil-hq/tern/pull/434) | fix\(i18n\): completed missing Traditional Chinese translations |
+| 2026-12-23 | [stencil-hq/tern #431](https://github.com/stencil-hq/tern/pull/431) | fix\(sdk\): passed OSC 5522 clipboard packets to Go programs |
+| 2026-12-23 | [stencil-hq/tern #429](https://github.com/stencil-hq/tern/pull/429) | fix\(sdk\): passed OSC 5522 clipboard packets to TypeScript programs |
+| 2026-12-23 | [stencil-hq/tern #422](https://github.com/stencil-hq/tern/pull/422) | fix\(sdk\): passed OSC 5522 clipboard packets to Python programs |
+| 2026-12-23 | [stencil-hq/tern #466](https://github.com/stencil-hq/tern/pull/466) | fix\(sdk\): decoded modifyOtherKeys sequences in Go keys |
 | 2026-12-08 | [wrong-nebula/sculta #345](https://github.com/wrong-nebula/sculta/pull/345) | perf\(core\): index dense vertex welds without changing representatives |
 | 2026-12-08 | [wrong-nebula/sculta #72](https://github.com/wrong-nebula/sculta/pull/72) | fix\(lang\): reject duplicate keyword arguments |
 | 2026-12-08 | [wrong-nebula/sculta #74](https://github.com/wrong-nebula/sculta/pull/74) | fix\(primitives\): reject duplicate loft elevations |

@@ -25,12 +25,13 @@ Python · Agent Skills · HyperFrames · CC BY-SA 4.0
 ## 开源贡献
 
 <!-- CONTRIBUTIONS:START -->
-**58 个已合并 PR · 5 个外部项目**
+**68 个已合并 PR · 6 个外部项目**
 
 我向外部开源项目贡献的成果，已被上游合并。
 
 | 项目 | 已合并 PR |
 | --- | --- |
+| [stencil-hq/tern](https://github.com/stencil-hq/tern) | 10 |
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 7 |
 | [yetone/magpie](https://github.com/yetone/magpie) | 39 |
 | [magpie-community/plugins](https://github.com/magpie-community/plugins) | 2 |
@@ -39,14 +40,14 @@ Python · Agent Skills · HyperFrames · CC BY-SA 4.0
 
 **最近合并**
 
-- [wrong-nebula/sculta #345](https://github.com/wrong-nebula/sculta/pull/345) — perf\(core\): index dense vertex welds without changing representatives
-- [wrong-nebula/sculta #72](https://github.com/wrong-nebula/sculta/pull/72) — fix\(lang\): reject duplicate keyword arguments
-- [wrong-nebula/sculta #74](https://github.com/wrong-nebula/sculta/pull/74) — fix\(primitives\): reject duplicate loft elevations
-- [wrong-nebula/sculta #77](https://github.com/wrong-nebula/sculta/pull/77) — fix: scale-invariant clearance contact detection
-- [wrong-nebula/sculta #86](https://github.com/wrong-nebula/sculta/pull/86) — fix\(mcp\): bound stdio frame size in the native server
-- [wrong-nebula/sculta #305](https://github.com/wrong-nebula/sculta/pull/305) — docs: describe on\(\) placement semantics
-- [wrong-nebula/sculta #261](https://github.com/wrong-nebula/sculta/pull/261) — fix\(mcp\): advertise the \`normals\` inspect topic
-- [yetone/magpie #1079](https://github.com/yetone/magpie/pull/1079) — fix\(autostart\): a launch agent left half-written reads as Open at log…
+- [stencil-hq/tern #467](https://github.com/stencil-hq/tern/pull/467) — fix\(sdk\): dropped malformed UTF-8 bytes in TypeScript key decoding
+- [stencil-hq/tern #465](https://github.com/stencil-hq/tern/pull/465) — fix\(sdk\): decoded modifyOtherKeys, Alt+Escape and cursor reports in Rust keys
+- [stencil-hq/tern #464](https://github.com/stencil-hq/tern/pull/464) — fix\(sdk\): decoded modifyOtherKeys, Alt+Escape and cursor reports in Python keys
+- [stencil-hq/tern #457](https://github.com/stencil-hq/tern/pull/457) — fix\(sdk\): kept an Escape before an OSC 5522 packet from merging into the next key
+- [stencil-hq/tern #447](https://github.com/stencil-hq/tern/pull/447) — fix\(ui\): ran new\_tab overrides from session tab controls
+- [stencil-hq/tern #434](https://github.com/stencil-hq/tern/pull/434) — fix\(i18n\): completed missing Traditional Chinese translations
+- [stencil-hq/tern #431](https://github.com/stencil-hq/tern/pull/431) — fix\(sdk\): passed OSC 5522 clipboard packets to Go programs
+- [stencil-hq/tern #429](https://github.com/stencil-hq/tern/pull/429) — fix\(sdk\): passed OSC 5522 clipboard packets to TypeScript programs
 
 [完整合并记录](https://github.com/TryWorld2026/TryWorld2026/blob/main/CONTRIBUTIONS.md) · [GitHub 已合并 PR](https://github.com/search?q=author%3ATryWorld2026+is%3Apr+is%3Apublic+is%3Amerged&type=pullrequests)
 
