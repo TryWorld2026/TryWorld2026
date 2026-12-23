@@ -4,23 +4,27 @@
 
 # TryWorld
 
-A maker from Ningxia, China. I use AI, code, and curiosity to turn ideas into things people can actually use. I maintain my own projects and contribute fixes, tests, and client integrations to open source.
+A maker from Ningxia, China. I build AI-agent skills, Windows desktop tools, and small web products, and I send fixes back to the open-source projects I use.
 
 [Website](https://tryworld.com.cn) · [Featured work](#featured-work) · [Open source](#open-source) · [What I work with](#what-i-work-with) · [Repositories](https://github.com/TryWorld2026?tab=repositories) · [简体中文](https://github.com/TryWorld2026/TryWorld2026/blob/main/README.zh-CN.md)
 
 ## Featured work
 
-One project I keep pushing on. Everything else stays out of this list.
+### Paper Algorithm
 
-### Paper Algorithm 纸上算法
+[Repository](https://github.com/TryWorld2026/paper-algorithm) · 35 stars · MIT
 
-**An AI-agent skill set that turns one sentence into a finished voiceover video** — [Repository](https://github.com/TryWorld2026/paper-algorithm)
+An agent skill set for Codex and Claude that turns one sentence into a finished Chinese voiceover video. Three skills run the pipeline from topic selection and script polishing through rendering, covers, and titles; a fourth writes scripts only. Two confirmation gates stop the run before anything is rendered without approval, and a machine check flags stock AI phrasing in scripts.
 
-Three Agent Skills chain topic, script, polish, rendering, covers, titles and a four-platform publish plan into one pipeline. Two hard gates block rendering without explicit confirmation, and a machine check catches clichés before a script is shown. 35 stars, 5 forks — the one project here others actually use.
+Python · Agent Skills · HyperFrames
 
-Python · Agent Skills · HyperFrames · CC BY-SA 4.0
+### Also building
 
-The rest are learning projects — a B站 personality-certificate generator, a Chinese-horror text adventure, a badminton scoreboard. Real and tested, but practice, not portfolio.
+| Project | What it is |
+| --- | --- |
+| [Xiyu](https://github.com/TryWorld2026/xiyu) ([website](https://xiyu.tryworld.com.cn/)) | A quiet Windows 10/11 desktop Dynamic Island written in Rust. Tracks focus timers and music progress, and has a dedicated state for when an AI agent waits on your decision (you still approve in the agent's own window). Preview builds for x64 are on the releases page. |
+| [songforge](https://github.com/TryWorld2026/songforge) | An agent skill and CLI that runs ACE Music V1 Flash locally to turn a prompt into a full song. Handles GPU memory preflight, Windows `MAX_PATH` cache failures, and slow model downloads before they break a run. Windows prebuilt package available. |
+| [dsh-astra-mode](https://github.com/TryWorld2026/dsh-astra-mode) | A persistent-mode plugin for DeepSeek Harness. Blocks `update_goal` completion until a verification command exits 0, with wall-clock and stall limits. Experimental, with benchmark results in the repo. |
 
 ## Open source
 
@@ -54,6 +58,8 @@ My contributions accepted and merged into external open-source projects.
 <sub>Synced daily as public PRs are merged.</sub>
 <!-- CONTRIBUTIONS:END -->
 
+Most of these patches are boundary fixes: terminal key decoding across Tern's Go, Rust, Python and TypeScript SDKs, geometry validation and MCP framing in Sculta, and Windows startup, path and streaming bugs in magpie.
+
 ## magpie contributor card
 
 <p align="center">
@@ -66,9 +72,9 @@ My contributions accepted and merged into external open-source projects.
 
 | Work | Technologies used in my projects |
 | --- | --- |
-| AI-agent tools and client integrations | Go, API gateways, model routing, configuration management, regression tests |
-| Desktop utilities and interactions | TypeScript, React, Electron, C# / WPF |
-| Practical web products and content workflows | JavaScript, Cloudflare Workers / D1, Python, Agent Skills |
+| Agent skills and content pipelines | Python, TypeScript, Agent Skills, HyperFrames, local TTS and music models |
+| Desktop utilities and interactions | Rust, TypeScript, React, Electron, C# / WPF |
+| Practical web products and maintenance | JavaScript, Cloudflare Workers / D1, GitHub Actions, Windows and cross-platform CI |
 
 Questions, feedback or improvements? Open an issue in the relevant project.
 

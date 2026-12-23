@@ -4,23 +4,27 @@
 
 # 试界 TryWorld
 
-来自宁夏的创作者。用 AI、代码和好奇心，把想法做成可以使用的东西。维护自己的项目，也为开源项目贡献修复、测试和客户端集成。
+来自宁夏的创作者。做 AI Agent 技能、Windows 桌面工具和小型 Web 产品，也把日常用到的开源项目里踩到的 bug 修回去。
 
 [个人网站](https://tryworld.com.cn) · [精选项目](#精选项目) · [开源贡献](#开源贡献) · [技术方向](#技术方向) · [全部仓库](https://github.com/TryWorld2026?tab=repositories) · [English](https://github.com/TryWorld2026/TryWorld2026/blob/main/README.md)
 
 ## 精选项目
 
-一个在持续做的项目。其余不列在这里。
-
 ### 纸上算法 Paper Algorithm
 
-**把一句话变成成片的口播视频的 AI 技能集** —— [仓库](https://github.com/TryWorld2026/paper-algorithm)
+[仓库](https://github.com/TryWorld2026/paper-algorithm) · 35 stars · MIT
 
-三个 Agent Skills 把选题、写稿、打磨、出片、封面、标题和四平台发布串成一条流水线。两道硬闸门没确认不渲染，机器检查在展示前拦掉套话。35 star、5 fork——这里唯一被别人用起来的项目。
+给 Codex、Claude 这类 Agent 用的一套技能集，把一句话做成一条中文口播视频。三个技能串起选题、写稿打磨、渲染成片、封面和标题，第四个只负责写稿。渲染前有两道确认闸门，脚本展示前还有机器检查拦套话。
 
-Python · Agent Skills · HyperFrames · CC BY-SA 4.0
+Python · Agent Skills · HyperFrames
 
-其余是学习项目：一个 B 站人格鉴定生成器、一个中式恐怖文字冒险、一个羽毛球计分板。都是真的、都过了测试，但那是练习，不是作品集。
+### 还在做的项目
+
+| 项目 | 是什么 |
+| --- | --- |
+| [汐屿 Xiyu](https://github.com/TryWorld2026/xiyu)（[官网](https://xiyu.tryworld.com.cn/)） | 用 Rust 写的 Windows 10/11 桌面灵动岛。平时贴着屏幕顶端做专注计时和音乐进度；Agent 等你拍板时，小岛也会切到专门的状态；点确认仍回到它自己的窗口。Releases 页有 x64 预览版安装包。 |
+| [songforge](https://github.com/TryWorld2026/songforge) | 基于 ACE Music V1 Flash 的本地音乐生成 skill + CLI，一句话出整首歌。提前处理显卡显存体检、Windows `MAX_PATH` 缓存路径超限和模型下载慢这几道坎，提供 Windows 预编译包。 |
+| [dsh-astra-mode](https://github.com/TryWorld2026/dsh-astra-mode) | 给 DeepSeek Harness 加的持久模式插件：拦住模型的 `update_goal` 完成请求，先跑验收命令，退出码为 0 才放行，另带时长和停滞刹车。目前还是实验版，仓库里有跑过的基准数据。 |
 
 ## 开源贡献
 
@@ -54,6 +58,8 @@ Python · Agent Skills · HyperFrames · CC BY-SA 4.0
 <sub>每天自动同步新合并的公开 PR。</sub>
 <!-- CONTRIBUTIONS:END -->
 
+这些补丁大多修的是边界问题：Tern 四个语言 SDK（Go、Rust、Python、TypeScript）里的按键序列解码、Sculta 的几何校验和 MCP 帧长限制，以及 magpie 在 Windows 上的自启动、路径和流式响应问题。
+
 ## magpie 贡献者卡片
 
 <p align="center">
@@ -66,9 +72,9 @@ Python · Agent Skills · HyperFrames · CC BY-SA 4.0
 
 | 正在做的事 | 项目中使用的技术 |
 | --- | --- |
-| AI Agent 工具与客户端集成 | Go、API 网关、模型路由、配置管理与回归测试 |
-| 桌面工具与交互 | TypeScript、React、Electron、C# / WPF |
-| 实用 Web 产品与内容工作流 | JavaScript、Cloudflare Workers / D1、Python、Agent Skills |
+| Agent 技能与内容工作流 | Python、TypeScript、Agent Skills、HyperFrames、本地语音与音乐模型 |
+| 桌面工具与交互 | Rust、TypeScript、React、Electron、C# / WPF |
+| Web 产品与仓库维护 | JavaScript、Cloudflare Workers / D1、GitHub Actions、Windows 与跨平台 CI |
 
 有问题、反馈或改进想法，欢迎在对应仓库提 Issue。
 
