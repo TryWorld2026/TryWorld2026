@@ -29,13 +29,13 @@ Python · Agent Skills · HyperFrames
 ## Open source
 
 <!-- CONTRIBUTIONS:START -->
-**68 merged PRs · 6 external projects**
+**78 merged PRs · 6 external projects**
 
 My contributions accepted and merged into external open-source projects.
 
 | Project | Merged PRs |
 | --- | --- |
-| [stencil-hq/tern](https://github.com/stencil-hq/tern) | 10 |
+| [stencil-hq/tern](https://github.com/stencil-hq/tern) | 20 |
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 7 |
 | [yetone/magpie](https://github.com/yetone/magpie) | 39 |
 | [magpie-community/plugins](https://github.com/magpie-community/plugins) | 2 |
@@ -44,14 +44,14 @@ My contributions accepted and merged into external open-source projects.
 
 **Recently merged**
 
-- [stencil-hq/tern #467](https://github.com/stencil-hq/tern/pull/467) — fix\(sdk\): dropped malformed UTF-8 bytes in TypeScript key decoding
-- [stencil-hq/tern #465](https://github.com/stencil-hq/tern/pull/465) — fix\(sdk\): decoded modifyOtherKeys, Alt+Escape and cursor reports in Rust keys
-- [stencil-hq/tern #464](https://github.com/stencil-hq/tern/pull/464) — fix\(sdk\): decoded modifyOtherKeys, Alt+Escape and cursor reports in Python keys
-- [stencil-hq/tern #457](https://github.com/stencil-hq/tern/pull/457) — fix\(sdk\): kept an Escape before an OSC 5522 packet from merging into the next key
-- [stencil-hq/tern #447](https://github.com/stencil-hq/tern/pull/447) — fix\(ui\): ran new\_tab overrides from session tab controls
-- [stencil-hq/tern #434](https://github.com/stencil-hq/tern/pull/434) — fix\(i18n\): completed missing Traditional Chinese translations
-- [stencil-hq/tern #431](https://github.com/stencil-hq/tern/pull/431) — fix\(sdk\): passed OSC 5522 clipboard packets to Go programs
-- [stencil-hq/tern #429](https://github.com/stencil-hq/tern/pull/429) — fix\(sdk\): passed OSC 5522 clipboard packets to TypeScript programs
+- [stencil-hq/tern #658](https://github.com/stencil-hq/tern/pull/658) — fix\(lens\): read attached search option values as values, not flags
+- [stencil-hq/tern #530](https://github.com/stencil-hq/tern/pull/530) — fix\(sdk\): decoded tmux F3 and private-use keys in Go
+- [stencil-hq/tern #529](https://github.com/stencil-hq/tern/pull/529) — fix\(sdk\): decoded private-use keys, cursor reports and Alt+Escape flush in TypeScript
+- [stencil-hq/tern #528](https://github.com/stencil-hq/tern/pull/528) — fix\(sdk\): decoded private-use keys and Alt+Escape flush in Rust
+- [stencil-hq/tern #527](https://github.com/stencil-hq/tern/pull/527) — fix\(sdk\): decoded private-use keys and Alt+Escape flush in Python
+- [stencil-hq/tern #451](https://github.com/stencil-hq/tern/pull/451) — fix\(sdk\): decoded SS3 keypad Enter in the TypeScript SDK
+- [stencil-hq/tern #450](https://github.com/stencil-hq/tern/pull/450) — fix\(sdk\): decoded kitty backspace and F13-F20 keys in the Go SDK
+- [stencil-hq/tern #449](https://github.com/stencil-hq/tern/pull/449) — fix\(sdk\): decoded SS3 keypad Enter in the Python SDK
 
 [Complete merged PR archive](https://github.com/TryWorld2026/TryWorld2026/blob/main/CONTRIBUTIONS.md) · [Merged PRs on GitHub](https://github.com/search?q=author%3ATryWorld2026+is%3Apr+is%3Apublic+is%3Amerged&type=pullrequests)
 

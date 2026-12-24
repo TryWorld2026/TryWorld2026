@@ -1,6 +1,6 @@
 # 已合并 PR 贡献记录 · Merged pull requests
 
-作者：[TryWorld2026](https://github.com/TryWorld2026) · 76 个已合并 PR · 68 个外部项目 PR · 8 个自身项目 PR
+作者：[TryWorld2026](https://github.com/TryWorld2026) · 86 个已合并 PR · 78 个外部项目 PR · 8 个自身项目 PR
 
 自动核对月份：**2026-12**（北京时间）。有变动时更新记录，至少每月刷新一次核对月份。
 
@@ -14,6 +14,16 @@
 
 | 合并日期（北京时间） | 项目 / PR | 标题 / Title |
 | --- | --- | --- |
+| 2026-12-24 | [stencil-hq/tern #658](https://github.com/stencil-hq/tern/pull/658) | fix\(lens\): read attached search option values as values, not flags |
+| 2026-12-24 | [stencil-hq/tern #530](https://github.com/stencil-hq/tern/pull/530) | fix\(sdk\): decoded tmux F3 and private-use keys in Go |
+| 2026-12-24 | [stencil-hq/tern #529](https://github.com/stencil-hq/tern/pull/529) | fix\(sdk\): decoded private-use keys, cursor reports and Alt+Escape flush in TypeScript |
+| 2026-12-24 | [stencil-hq/tern #528](https://github.com/stencil-hq/tern/pull/528) | fix\(sdk\): decoded private-use keys and Alt+Escape flush in Rust |
+| 2026-12-24 | [stencil-hq/tern #527](https://github.com/stencil-hq/tern/pull/527) | fix\(sdk\): decoded private-use keys and Alt+Escape flush in Python |
+| 2026-12-24 | [stencil-hq/tern #451](https://github.com/stencil-hq/tern/pull/451) | fix\(sdk\): decoded SS3 keypad Enter in the TypeScript SDK |
+| 2026-12-24 | [stencil-hq/tern #450](https://github.com/stencil-hq/tern/pull/450) | fix\(sdk\): decoded kitty backspace and F13-F20 keys in the Go SDK |
+| 2026-12-24 | [stencil-hq/tern #449](https://github.com/stencil-hq/tern/pull/449) | fix\(sdk\): decoded SS3 keypad Enter in the Python SDK |
+| 2026-12-24 | [stencil-hq/tern #448](https://github.com/stencil-hq/tern/pull/448) | fix\(sdk\): decoded the kitty meta modifier in the TypeScript SDK |
+| 2026-12-24 | [stencil-hq/tern #417](https://github.com/stencil-hq/tern/pull/417) | fix\(sdk\): exposed the annotate terminal feature in the TypeScript SDK |
 | 2026-12-23 | [stencil-hq/tern #467](https://github.com/stencil-hq/tern/pull/467) | fix\(sdk\): dropped malformed UTF-8 bytes in TypeScript key decoding |
 | 2026-12-23 | [stencil-hq/tern #465](https://github.com/stencil-hq/tern/pull/465) | fix\(sdk\): decoded modifyOtherKeys, Alt+Escape and cursor reports in Rust keys |
 | 2026-12-23 | [stencil-hq/tern #464](https://github.com/stencil-hq/tern/pull/464) | fix\(sdk\): decoded modifyOtherKeys, Alt+Escape and cursor reports in Python keys |
