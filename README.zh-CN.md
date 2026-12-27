@@ -29,13 +29,13 @@ Python · Agent Skills · HyperFrames
 ## 开源贡献
 
 <!-- CONTRIBUTIONS:START -->
-**78 个已合并 PR · 6 个外部项目**
+**85 个已合并 PR · 6 个外部项目**
 
 我向外部开源项目贡献的成果，已被上游合并。
 
 | 项目 | 已合并 PR |
 | --- | --- |
-| [stencil-hq/tern](https://github.com/stencil-hq/tern) | 20 |
+| [stencil-hq/tern](https://github.com/stencil-hq/tern) | 27 |
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 7 |
 | [yetone/magpie](https://github.com/yetone/magpie) | 39 |
 | [magpie-community/plugins](https://github.com/magpie-community/plugins) | 2 |
@@ -44,14 +44,14 @@ Python · Agent Skills · HyperFrames
 
 **最近合并**
 
+- [stencil-hq/tern #693](https://github.com/stencil-hq/tern/pull/693) — fix\(sdk\): answered parameterless DA1 queries in the Go SDK
+- [stencil-hq/tern #692](https://github.com/stencil-hq/tern/pull/692) — fix\(sdk\): decoded kitty shifted keys and associated text in the Rust SDK
+- [stencil-hq/tern #690](https://github.com/stencil-hq/tern/pull/690) — fix\(sdk\): decoded kitty shifted keys and associated text in the Python SDK
+- [stencil-hq/tern #689](https://github.com/stencil-hq/tern/pull/689) — fix\(lens\): fixed stale live log views and blame authors with numbers
+- [stencil-hq/tern #695](https://github.com/stencil-hq/tern/pull/695) — fix\(sdk\): reported releasable input holds while skipping oversized packets in the Python SDK
+- [stencil-hq/tern #691](https://github.com/stencil-hq/tern/pull/691) — fix\(sdk\): decoded kitty shifted keys and associated text in the TypeScript SDK
+- [stencil-hq/tern #672](https://github.com/stencil-hq/tern/pull/672) — fix\(sdk\): kept TypeScript TSP messages split at an Escape from losing that Escape
 - [stencil-hq/tern #658](https://github.com/stencil-hq/tern/pull/658) — fix\(lens\): read attached search option values as values, not flags
-- [stencil-hq/tern #530](https://github.com/stencil-hq/tern/pull/530) — fix\(sdk\): decoded tmux F3 and private-use keys in Go
-- [stencil-hq/tern #529](https://github.com/stencil-hq/tern/pull/529) — fix\(sdk\): decoded private-use keys, cursor reports and Alt+Escape flush in TypeScript
-- [stencil-hq/tern #528](https://github.com/stencil-hq/tern/pull/528) — fix\(sdk\): decoded private-use keys and Alt+Escape flush in Rust
-- [stencil-hq/tern #527](https://github.com/stencil-hq/tern/pull/527) — fix\(sdk\): decoded private-use keys and Alt+Escape flush in Python
-- [stencil-hq/tern #451](https://github.com/stencil-hq/tern/pull/451) — fix\(sdk\): decoded SS3 keypad Enter in the TypeScript SDK
-- [stencil-hq/tern #450](https://github.com/stencil-hq/tern/pull/450) — fix\(sdk\): decoded kitty backspace and F13-F20 keys in the Go SDK
-- [stencil-hq/tern #449](https://github.com/stencil-hq/tern/pull/449) — fix\(sdk\): decoded SS3 keypad Enter in the Python SDK
 
 [完整合并记录](https://github.com/TryWorld2026/TryWorld2026/blob/main/CONTRIBUTIONS.md) · [GitHub 已合并 PR](https://github.com/search?q=author%3ATryWorld2026+is%3Apr+is%3Apublic+is%3Amerged&type=pullrequests)
 

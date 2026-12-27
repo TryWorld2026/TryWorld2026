@@ -1,6 +1,6 @@
 # 已合并 PR 贡献记录 · Merged pull requests
 
-作者：[TryWorld2026](https://github.com/TryWorld2026) · 86 个已合并 PR · 78 个外部项目 PR · 8 个自身项目 PR
+作者：[TryWorld2026](https://github.com/TryWorld2026) · 93 个已合并 PR · 85 个外部项目 PR · 8 个自身项目 PR
 
 自动核对月份：**2026-12**（北京时间）。有变动时更新记录，至少每月刷新一次核对月份。
 
@@ -14,6 +14,13 @@
 
 | 合并日期（北京时间） | 项目 / PR | 标题 / Title |
 | --- | --- | --- |
+| 2026-12-27 | [stencil-hq/tern #693](https://github.com/stencil-hq/tern/pull/693) | fix\(sdk\): answered parameterless DA1 queries in the Go SDK |
+| 2026-12-27 | [stencil-hq/tern #692](https://github.com/stencil-hq/tern/pull/692) | fix\(sdk\): decoded kitty shifted keys and associated text in the Rust SDK |
+| 2026-12-27 | [stencil-hq/tern #690](https://github.com/stencil-hq/tern/pull/690) | fix\(sdk\): decoded kitty shifted keys and associated text in the Python SDK |
+| 2026-12-27 | [stencil-hq/tern #689](https://github.com/stencil-hq/tern/pull/689) | fix\(lens\): fixed stale live log views and blame authors with numbers |
+| 2026-12-27 | [stencil-hq/tern #695](https://github.com/stencil-hq/tern/pull/695) | fix\(sdk\): reported releasable input holds while skipping oversized packets in the Python SDK |
+| 2026-12-27 | [stencil-hq/tern #691](https://github.com/stencil-hq/tern/pull/691) | fix\(sdk\): decoded kitty shifted keys and associated text in the TypeScript SDK |
+| 2026-12-27 | [stencil-hq/tern #672](https://github.com/stencil-hq/tern/pull/672) | fix\(sdk\): kept TypeScript TSP messages split at an Escape from losing that Escape |
 | 2026-12-24 | [stencil-hq/tern #658](https://github.com/stencil-hq/tern/pull/658) | fix\(lens\): read attached search option values as values, not flags |
 | 2026-12-24 | [stencil-hq/tern #530](https://github.com/stencil-hq/tern/pull/530) | fix\(sdk\): decoded tmux F3 and private-use keys in Go |
 | 2026-12-24 | [stencil-hq/tern #529](https://github.com/stencil-hq/tern/pull/529) | fix\(sdk\): decoded private-use keys, cursor reports and Alt+Escape flush in TypeScript |
