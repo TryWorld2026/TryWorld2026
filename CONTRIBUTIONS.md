@@ -1,6 +1,6 @@
 # 已合并 PR 贡献记录 · Merged pull requests
 
-作者：[TryWorld2026](https://github.com/TryWorld2026) · 93 个已合并 PR · 85 个外部项目 PR · 8 个自身项目 PR
+作者：[TryWorld2026](https://github.com/TryWorld2026) · 97 个已合并 PR · 86 个外部项目 PR · 11 个自身项目 PR
 
 自动核对月份：**2026-12**（北京时间）。有变动时更新记录，至少每月刷新一次核对月份。
 
@@ -14,6 +14,7 @@
 
 | 合并日期（北京时间） | 项目 / PR | 标题 / Title |
 | --- | --- | --- |
+| 2026-12-28 | [hashgraph-online/awesome-blood #239](https://github.com/hashgraph-online/awesome-blood/pull/239) | Add Vein for Windows to Examples &amp; Demos |
 | 2026-12-27 | [stencil-hq/tern #693](https://github.com/stencil-hq/tern/pull/693) | fix\(sdk\): answered parameterless DA1 queries in the Go SDK |
 | 2026-12-27 | [stencil-hq/tern #692](https://github.com/stencil-hq/tern/pull/692) | fix\(sdk\): decoded kitty shifted keys and associated text in the Rust SDK |
 | 2026-12-27 | [stencil-hq/tern #690](https://github.com/stencil-hq/tern/pull/690) | fix\(sdk\): decoded kitty shifted keys and associated text in the Python SDK |
@@ -104,6 +105,9 @@
 
 | 合并日期（北京时间） | 项目 / PR | 标题 / Title |
 | --- | --- | --- |
+| 2026-12-29 | [TryWorld2026/vein #6](https://github.com/TryWorld2026/vein/pull/6) | docs: document maintainer PR and auto-merge workflow |
+| 2026-12-28 | [TryWorld2026/vein #4](https://github.com/TryWorld2026/vein/pull/4) | ci: add HOL Blood scan workflow |
+| 2026-12-28 | [TryWorld2026/vein #3](https://github.com/TryWorld2026/vein/pull/3) | docs: add the HOL Blood scan badge |
 | 2026-12-22 | [TryWorld2026/dsh-astra-mode #1](https://github.com/TryWorld2026/dsh-astra-mode/pull/1) | 0.4.0 candidate: fail-closed records, real Host E2E, external benchmark gate |
 | 2026-12-18 | [TryWorld2026/xiyu #2](https://github.com/TryWorld2026/xiyu/pull/2) | feat: 汐屿签名自动更新与官网动态同步 |
 | 2026-12-18 | [TryWorld2026/xiyu #1](https://github.com/TryWorld2026/xiyu/pull/1) | release: 官网、动效与新安装器源码收口 |
