@@ -1,6 +1,6 @@
 # 已合并 PR 贡献记录 · Merged pull requests
 
-作者：[TryWorld2026](https://github.com/TryWorld2026) · 97 个已合并 PR · 86 个外部项目 PR · 11 个自身项目 PR
+作者：[TryWorld2026](https://github.com/TryWorld2026) · 109 个已合并 PR · 86 个外部项目 PR · 23 个自身项目 PR
 
 自动核对月份：**2026-12**（北京时间）。有变动时更新记录，至少每月刷新一次核对月份。
 
@@ -105,6 +105,18 @@
 
 | 合并日期（北京时间） | 项目 / PR | 标题 / Title |
 | --- | --- | --- |
+| 2026-12-31 | [TryWorld2026/tidebar #12](https://github.com/TryWorld2026/tidebar/pull/12) | chore\(oss\): 标准开源仓库建设并接入 Blood 生态 |
+| 2026-12-31 | [TryWorld2026/vein #8](https://github.com/TryWorld2026/vein/pull/8) | 更新 README.md |
+| 2026-12-30 | [TryWorld2026/tidebar #10](https://github.com/TryWorld2026/tidebar/pull/10) | feat: Smooth 剩余模块移植与 v0.7.1 增量对齐（Blood） |
+| 2026-12-30 | [TryWorld2026/tidebar #9](https://github.com/TryWorld2026/tidebar/pull/9) | feat: Smooth 剩余模型与边界持续移植（Blood） |
+| 2026-12-30 | [TryWorld2026/tidebar #8](https://github.com/TryWorld2026/tidebar/pull/8) | draft: Smooth 纯模型与功能边界持续移植（Blood，承接 #7） |
+| 2026-12-30 | [TryWorld2026/tidebar #7](https://github.com/TryWorld2026/tidebar/pull/7) | feat: port Smooth to native Blood for Windows 11 \(Tidebar 0.3.0\) |
+| 2026-12-29 | [TryWorld2026/tidebar #6](https://github.com/TryWorld2026/tidebar/pull/6) | feat\(prd-pass2c\): central liquid capsule + event sources, G-03 i18n, G-01 hotkeys table, audio/Quick extensions |
+| 2026-12-29 | [TryWorld2026/tidebar #5](https://github.com/TryWorld2026/tidebar/pull/5) | feat\(prd-pass2b\): Start Pinned/Recent/MRU &amp; B-04 custom, safe uninstall, UWP search, Stash, sys/screen/wifi |
+| 2026-12-29 | [TryWorld2026/tidebar #4](https://github.com/TryWorld2026/tidebar/pull/4) | feat\(prd-pass2a\): Home persistence, native text input, local .ics &amp; calendar, notes md, card masks \(+ module wave integration\) |
+| 2026-12-29 | [TryWorld2026/tidebar #3](https://github.com/TryWorld2026/tidebar/pull/3) | feat\(modules\): backfill wave A — 18 modules, STA OLE drag fix &amp; safe native helpers \(1923 tests\) |
+| 2026-12-29 | [TryWorld2026/tidebar #2](https://github.com/TryWorld2026/tidebar/pull/2) | fix\(verify\): modifier-release hygiene in GUI tests &amp; deterministic evidence unit tests |
+| 2026-12-29 | [TryWorld2026/tidebar #1](https://github.com/TryWorld2026/tidebar/pull/1) | test\(evidence\): PRD M0 gate-run backfill \(9 scripts exit=0\) &amp; 50-row audit |
 | 2026-12-29 | [TryWorld2026/vein #6](https://github.com/TryWorld2026/vein/pull/6) | docs: document maintainer PR and auto-merge workflow |
 | 2026-12-28 | [TryWorld2026/vein #4](https://github.com/TryWorld2026/vein/pull/4) | ci: add HOL Blood scan workflow |
 | 2026-12-28 | [TryWorld2026/vein #3](https://github.com/TryWorld2026/vein/pull/3) | docs: add the HOL Blood scan badge |
