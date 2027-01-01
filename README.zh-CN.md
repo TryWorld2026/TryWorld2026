@@ -29,14 +29,14 @@ Python · Agent Skills · HyperFrames
 ## 开源贡献
 
 <!-- CONTRIBUTIONS:START -->
-**86 个已合并 PR · 7 个外部项目**
+**88 个已合并 PR · 7 个外部项目**
 
 我向外部开源项目贡献的成果，已被上游合并。
 
 | 项目 | 已合并 PR |
 | --- | --- |
+| [stencil-hq/tern](https://github.com/stencil-hq/tern) | 29 |
 | [hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood) | 1 |
-| [stencil-hq/tern](https://github.com/stencil-hq/tern) | 27 |
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 7 |
 | [yetone/magpie](https://github.com/yetone/magpie) | 39 |
 | [magpie-community/plugins](https://github.com/magpie-community/plugins) | 2 |
@@ -45,14 +45,14 @@ Python · Agent Skills · HyperFrames
 
 **最近合并**
 
+- [stencil-hq/tern #1505](https://github.com/stencil-hq/tern/pull/1505) — fix\(sdk\): chunked bodies in one look in the Rust SDK and Tern
+- [stencil-hq/tern #1445](https://github.com/stencil-hq/tern/pull/1445) — fix\(lens\): read bundled and valued curl options like curl does
 - [hashgraph-online/awesome-blood #239](https://github.com/hashgraph-online/awesome-blood/pull/239) — Add Vein for Windows to Examples &amp; Demos
 - [stencil-hq/tern #693](https://github.com/stencil-hq/tern/pull/693) — fix\(sdk\): answered parameterless DA1 queries in the Go SDK
 - [stencil-hq/tern #692](https://github.com/stencil-hq/tern/pull/692) — fix\(sdk\): decoded kitty shifted keys and associated text in the Rust SDK
 - [stencil-hq/tern #690](https://github.com/stencil-hq/tern/pull/690) — fix\(sdk\): decoded kitty shifted keys and associated text in the Python SDK
 - [stencil-hq/tern #689](https://github.com/stencil-hq/tern/pull/689) — fix\(lens\): fixed stale live log views and blame authors with numbers
 - [stencil-hq/tern #695](https://github.com/stencil-hq/tern/pull/695) — fix\(sdk\): reported releasable input holds while skipping oversized packets in the Python SDK
-- [stencil-hq/tern #691](https://github.com/stencil-hq/tern/pull/691) — fix\(sdk\): decoded kitty shifted keys and associated text in the TypeScript SDK
-- [stencil-hq/tern #672](https://github.com/stencil-hq/tern/pull/672) — fix\(sdk\): kept TypeScript TSP messages split at an Escape from losing that Escape
 
 [完整合并记录](https://github.com/TryWorld2026/TryWorld2026/blob/main/CONTRIBUTIONS.md) · [GitHub 已合并 PR](https://github.com/search?q=author%3ATryWorld2026+is%3Apr+is%3Apublic+is%3Amerged&type=pullrequests)
 

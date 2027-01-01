@@ -1,8 +1,8 @@
 # 已合并 PR 贡献记录 · Merged pull requests
 
-作者：[TryWorld2026](https://github.com/TryWorld2026) · 109 个已合并 PR · 86 个外部项目 PR · 23 个自身项目 PR
+作者：[TryWorld2026](https://github.com/TryWorld2026) · 115 个已合并 PR · 88 个外部项目 PR · 27 个自身项目 PR
 
-自动核对月份：**2026-12**（北京时间）。有变动时更新记录，至少每月刷新一次核对月份。
+自动核对月份：**2027-01**（北京时间）。有变动时更新记录，至少每月刷新一次核对月份。
 
 本列表收录已被合并的公开 PR。
 
@@ -14,6 +14,8 @@
 
 | 合并日期（北京时间） | 项目 / PR | 标题 / Title |
 | --- | --- | --- |
+| 2026-12-31 | [stencil-hq/tern #1505](https://github.com/stencil-hq/tern/pull/1505) | fix\(sdk\): chunked bodies in one look in the Rust SDK and Tern |
+| 2026-12-31 | [stencil-hq/tern #1445](https://github.com/stencil-hq/tern/pull/1445) | fix\(lens\): read bundled and valued curl options like curl does |
 | 2026-12-28 | [hashgraph-online/awesome-blood #239](https://github.com/hashgraph-online/awesome-blood/pull/239) | Add Vein for Windows to Examples &amp; Demos |
 | 2026-12-27 | [stencil-hq/tern #693](https://github.com/stencil-hq/tern/pull/693) | fix\(sdk\): answered parameterless DA1 queries in the Go SDK |
 | 2026-12-27 | [stencil-hq/tern #692](https://github.com/stencil-hq/tern/pull/692) | fix\(sdk\): decoded kitty shifted keys and associated text in the Rust SDK |
@@ -105,6 +107,10 @@
 
 | 合并日期（北京时间） | 项目 / PR | 标题 / Title |
 | --- | --- | --- |
+| 2027-01-01 | [TryWorld2026/tidebar #16](https://github.com/TryWorld2026/tidebar/pull/16) | feat\(port\): Wave 1 batch 1 — v0.7.1 search fold/accent, week/region/layout/mirror helpers and ICS to\_local parity |
+| 2027-01-01 | [TryWorld2026/vein #11](https://github.com/TryWorld2026/vein/pull/11) | release: prepare v0.2.12 |
+| 2027-01-01 | [TryWorld2026/vein #10](https://github.com/TryWorld2026/vein/pull/10) | fix: port selected upstream hardening fixes |
+| 2026-12-31 | [TryWorld2026/tidebar #15](https://github.com/TryWorld2026/tidebar/pull/15) | feat\(port\): Wave 0 v0.7.1 removal/jumps/textbox/looks/blink and quickadd19 parity收尾 |
 | 2026-12-31 | [TryWorld2026/tidebar #12](https://github.com/TryWorld2026/tidebar/pull/12) | chore\(oss\): 标准开源仓库建设并接入 Blood 生态 |
 | 2026-12-31 | [TryWorld2026/vein #8](https://github.com/TryWorld2026/vein/pull/8) | 更新 README.md |
 | 2026-12-30 | [TryWorld2026/tidebar #10](https://github.com/TryWorld2026/tidebar/pull/10) | feat: Smooth 剩余模块移植与 v0.7.1 增量对齐（Blood） |
