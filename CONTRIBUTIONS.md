@@ -1,6 +1,6 @@
 # 已合并 PR 贡献记录 · Merged pull requests
 
-作者：[TryWorld2026](https://github.com/TryWorld2026) · 115 个已合并 PR · 88 个外部项目 PR · 27 个自身项目 PR
+作者：[TryWorld2026](https://github.com/TryWorld2026) · 116 个已合并 PR · 88 个外部项目 PR · 28 个自身项目 PR
 
 自动核对月份：**2027-01**（北京时间）。有变动时更新记录，至少每月刷新一次核对月份。
 
@@ -107,6 +107,7 @@
 
 | 合并日期（北京时间） | 项目 / PR | 标题 / Title |
 | --- | --- | --- |
+| 2027-01-02 | [TryWorld2026/tidebar #18](https://github.com/TryWorld2026/tidebar/pull/18) | feat\(port\): Wave 1 batch 2 — reading/calendars/vault/place/disks pure modules and word\_score fix |
 | 2027-01-01 | [TryWorld2026/tidebar #16](https://github.com/TryWorld2026/tidebar/pull/16) | feat\(port\): Wave 1 batch 1 — v0.7.1 search fold/accent, week/region/layout/mirror helpers and ICS to\_local parity |
 | 2027-01-01 | [TryWorld2026/vein #11](https://github.com/TryWorld2026/vein/pull/11) | release: prepare v0.2.12 |
 | 2027-01-01 | [TryWorld2026/vein #10](https://github.com/TryWorld2026/vein/pull/10) | fix: port selected upstream hardening fixes |
